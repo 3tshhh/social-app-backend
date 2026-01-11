@@ -1,0 +1,6 @@
+node_modules
+dist
+access.log
+.env
+nodemon.json
+package-lock.json
